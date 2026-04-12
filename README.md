@@ -13,5 +13,13 @@ This project is a production-ready Machine Learning pipeline that predicts fraud
 ## Local Setup Instructions
 1. Clone this repository to your local machine.
 2. Create a virtual environment and install dependencies:
-   ```bash
+  ```bash
+   python -m venv venv
+   venv\Scripts\activate
    pip install -r requirements.txt
+   ```
+3. Run the backend using `uvicorn`:
+   ```bash
+   uvicorn main:app --reload
+   ```
+   *Your backend is now running locally at `http://127.0.0.1:7860`.*
