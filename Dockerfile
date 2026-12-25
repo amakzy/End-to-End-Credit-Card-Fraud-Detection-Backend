@@ -1,5 +1,5 @@
 # 1. Use official Python slim image for a minimal footprint
-FROM python:3.10-slim
+FROM python:3.12-slim
 
 # 2. Set environment variables for optimal Python behavior in Docker
 ENV PYTHONDONTWRITEBYTECODE=1 \
